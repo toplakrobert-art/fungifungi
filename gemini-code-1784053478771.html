@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FungiFungi | Gourmet Gobe & Kompleti za gojenje</title>
+    <!-- Tailwind CSS za sodoben in odziven dizajn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#153322',     // Točna temno zelena iz vašega logotipa
+                        goldcream: '#FAF9F6',  // Krem barva za poudarke
+                        cream: '#F4F1DE',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700;800&display=swap');
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#FAF9F6] text-stone-850 leading-relaxed">
+
+    <!-- NAVIGACIJSKA VRSTICA Z VEČJIM LOGOTIPOM (200 %) -->
+    <nav class="bg-forest text-cream sticky top-0 z-50 shadow-lg border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 py-2 flex justify-between items-center">
+            
+            <!-- LOGOTIP -->
+            <a href="#" class="flex items-center group" aria-label="FungiFungi Domov">
+                <!-- Naloži vašo sliko LogoFungifungi.png -->
+                <img src="LogoFungifungi.png" alt="FungiFungi Gourmet Gobe Logo" class="h-40 w-auto transition-transform duration-300 group-hover:scale-[1.02]">
+            </a>
+
+            <!-- MENI -->
+            <div class="hidden md:flex space-x-8 font-medium text-sm tracking-wider uppercase">
+                <a href="#domov" class="hover:text-goldcream/80 transition">Domov</a>
+                <a href="#o-nas" class="hover:text-goldcream/80 transition">O nas</a>
+                <a href="#ponudba" class="hover:text-goldcream/80 transition">Ponudba</a>
+                <a href="#kontakt" class="hover:text-goldcream/80 transition">Kontakt</a>
+            </div>
+            
+            <a href="#ponudba" class="bg-cream hover:bg-white text-forest font-bold px-6 py-2.5 rounded-full transition text-xs tracking-wider uppercase shadow-md">
+                Trgovina
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SEKCIJA -->
+    <section id="domov" class="relative bg-forest text-[#FAF9F6] py-28 md:py-40 px-6 overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#FFF_1px,transparent_1px)] [background-size:24px_24px]"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="text-goldcream uppercase tracking-[0.2em] text-xs font-bold">Naravna & Lokalna kulinarika</span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mt-4 mb-6 leading-tight tracking-tight text-white">
+                Spoznajte čarobni svet <span class="text-goldcream font-light italic">Gourmet</span> gob
+            </h1>
+            <p class="text-lg md:text-xl text-stone-300 max-w-2xl mx-auto mb-10 font-light">
+                Od sveže nabranih eksotičnih vrst do enostavnih kompletov za domačo vzgojo. Prinašamo okuse gozda direktno v vašo kuhinjo.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#ponudba" class="bg-[#FAF9F6] hover:bg-white text-forest font-bold px-8 py-3 rounded-lg shadow-lg transition tracking-wide uppercase text-sm">
+                    Preveri ponudbo
+                </a>
+                <a href="#o-nas" class="border border-cream/20 hover:border-cream/60 text-cream px-8 py-3 rounded-lg transition tracking-wide uppercase text-sm">
+                    Naša zgodba
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- O NAS -->
+    <section id="o-nas" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="text-forest font-bold uppercase tracking-widest text-xs">O podjetju FungiFungi</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-forest mt-2 mb-6">Ljubezen do mikologije in trajnosti</h2>
+                <p class="text-stone-650 mb-6 font-light">
+                    Pri **FungiFungi** verjamemo, da so glive ključ do bolj trajnostne in zdrave prihodnosti. Naše poslanstvo je približati skrivnostni in čudoviti svet mikologije vsakemu gospodinjstvu v Sloveniji.
+                </p>
+                <p class="text-stone-650 mb-8 font-light">
+                    Vse naše gobe in kompleti so pripravljeni v nadzorovanem, naravnem okolju z uporabo lokalnih, organskih materialov brez kakršnih koli kemičnih dodatkov.
+                </p>
+                <div class="flex gap-8">
+                    <div>
+                        <h4 class="text-3xl font-extrabold text-forest">100%</h4>
+                        <p class="text-[10px] text-stone-400 uppercase tracking-wider mt-1 font-bold">Naravno & Organsko</p>
+                    </div>
+                    <div class="border-l border-stone-200 pl-8">
+                        <h4 class="text-3xl font-extrabold text-forest">Lokalno</h4>
+                        <p class="text-[10px] text-stone-400 uppercase tracking-wider mt-1 font-bold">Vzgojeno v Sloveniji</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grafični element na desni -->
+            <div class="bg-forest/5 rounded-3xl p-12 flex flex-col justify-center items-center text-center border border-forest/10 min-h-[350px]">
+                <div class="p-4 bg-white rounded-full shadow-md mb-6 text-3xl">🔬</div>
+                <h3 class="text-xl font-bold text-forest mb-3">Enostavna vzgoja doma</h3>
+                <p class="text-stone-600 text-sm max-w-xs font-light">
+                    Naši kompleti za gojenje so zasnovani tako, da uspevajo v vsakem stanovanju. Prve gobe boste obrali že v slabih dveh tednih!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PONUDBA (IZDELKI - Z VGRAJENIMI SLIKAMI GOB) -->
+    <section id="ponudba" class="bg-[#F4F4F0] py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="text-forest font-bold uppercase tracking-widest text-xs">Vrhunska kakovost</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-forest mt-2">Ponudba FungiFungi</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Kartica 1: Kompleti za gojenje (Ostrigarji) -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-stone-200/60 hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-64 overflow-hidden relative">
+                        <!-- Čudovita slika rasti rumenih in sivih ostrigarjev doma -->
+                        <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=800&q=80" alt="Komplet za gojenje ostrigarjev" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-forest text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Najbolj prodajano</span>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-forest mb-2">Kompleti za gojenje</h3>
+                            <p class="text-stone-600 text-sm mb-6 font-light">
+                                Enostavni kompleti (Grow Kit). Samo popršite z vodo in čez 10-14 dni že uživajte v lastnih svežih, sočnih ostrigarjih.
+                            </p>
+                        </div>
+                        <a href="#kontakt" class="text-forest font-bold text-sm hover:underline flex items-center gap-2">
+                            Prebrskaj komplete <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kartica 2: Sveži kraljevi ostrigarji & Šitaki -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-stone-200/60 hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-64 overflow-hidden relative">
+                        <!-- Izbrana slika kraljevih ostrigarjev in svežih šitak -->
+                        <img src="https://images.unsplash.com/photo-1599054802207-91d346adc120?auto=format&fit=crop&w=800&q=80" alt="Sveži kraljevi ostrigarji in šitaki" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 left-4 bg-goldcream text-forest text-[10px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full">Sveža letina</span>
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-forest mb-2">Sveže Gourmet Gobe</h3>
+                            <p class="text-stone-600 text-sm mb-6 font-light">
+                                Dnevno sveže nabrani, mesnati **kraljevi ostrigarji** in aromatične gobe **šitaki** za nepozabne kulinarične mojstrovine.
+                            </p>
+                        </div>
+                        <a href="#kontakt" class="text-forest font-bold text-sm hover:underline flex items-center gap-2">
+                            Naroči sveže gobe <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kartica 3: Tinkture in ekstrakti -->
+                <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-stone-200/60 hover:shadow-xl transition duration-300 flex flex-col">
+                    <div class="h-64 overflow-hidden relative">
+                        <!-- Slika medicinskih gob v gozdu (Reishi) -->
+                        <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=80" alt="Tinkture in ekstrakti medicinskih gob" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="p-8 flex-grow flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-forest mb-2">Tinkture in ekstrakti</h3>
+                            <p class="text-stone-600 text-sm mb-6 font-light">
+                                Koncentrirani tekoči dvojni ekstrakti iz medicinskih gob (Reishi, Levja griva) za celostno podporo imunskemu sistemu in fokusu.
+                            </p>
+                        </div>
+                        <a href="#kontakt" class="text-forest font-bold text-sm hover:underline flex items-center gap-2">
+                            Razišči ekstrakte <span>&rarr;</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="bg-forest text-cream rounded-3xl p-8 md:p-16 shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#FFF_1px,transparent_1px)] [background-size:16px_16px]"></div>
+            <div class="relative z-10">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-extrabold text-white">Stopite v stik z nami</h2>
+                    <p class="text-stone-300 mt-2 font-light">Imate vprašanje glede gojenja ali naročila večjih količin? Pišite nam!</p>
+                </div>
+
+                <form class="space-y-6" onsubmit="event.preventDefault(); alert('Hvala! Vaše sporočilo je bilo uspešno poslano.');">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/80">Ime in priimek</label>
+                            <input type="text" required class="w-full bg-white/10 border border-white/15 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-goldcream transition">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/80">E-pošta</label>
+                            <input type="email" required class="w-full bg-white/10 border border-white/15 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-goldcream transition">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/80">Vaše sporočilo</label>
+                        <textarea rows="4" required class="w-full bg-white/10 border border-white/15 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-goldcream transition"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-[#FAF9F6] hover:bg-white text-forest font-bold px-10 py-3.5 rounded-lg transition tracking-wider uppercase text-xs w-full sm:w-auto shadow-md">
+                            Pošlji povpraševanje
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0D2116] text-stone-400 py-16 px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-4">
+                <!-- Logotip v nogi -->
+                <img src="LogoFungifungi.png" alt="FungiFungi Footer Logo" class="h-28 w-auto opacity-75">
+                <div>
+                    <span class="text-sm text-stone-500 block mt-1">Vse pravice pridržane &copy; 2026</span>
+                </div>
+            </div>
+            <div class="flex space-x-8 text-sm">
+                <a href="#o-nas" class="hover:text-cream transition">O nas</a>
+                <a href="#ponudba" class="hover:text-cream transition">Pogoji poslovanja</a>
+                <a href="#kontakt" class="hover:text-cream transition">Zasebnost</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
